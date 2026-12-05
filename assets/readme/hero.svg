@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Bhavya Arora — Computer Science Engineering Undergraduate building Full-Stack, Mobile, AI/OCR, and Embedded IoT Systems">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#131922" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3fb950" />
+      <stop offset="50%" stop-color="#58a6ff" />
+      <stop offset="100%" stop-color="#d2a8ff" />
+    </linearGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#21262d" />
+    </pattern>
+  </defs>
+
+  
+  <rect x="2" y="2" width="1196" height="316" rx="16" fill="url(#bgGrad)" stroke="#30363d" stroke-width="2" />
+  <rect x="2" y="2" width="1196" height="316" rx="16" fill="url(#dotGrid)" opacity="0.65" />
+
+  
+  <rect x="2" y="2" width="1196" height="40" rx="16" fill="#161b22" />
+  <rect x="2" y="24" width="1196" height="18" fill="#161b22" />
+  <line x1="2" y1="42" x2="1198" y2="42" stroke="#30363d" stroke-width="1.5" />
+
+  
+  <circle cx="28" cy="22" r="6" fill="#ff5f56" />
+  <circle cx="48" cy="22" r="6" fill="#ffbd2e" />
+  <circle cx="68" cy="22" r="6" fill="#27c93f" />
+
+  
+  <text x="96" y="27" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600">
+    zen@archlinux:~/bhavyaa-006 — nvim README.md
+  </text>
+  <text x="1164" y="27" text-anchor="end" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">
+    ● B.E. CSE · Bengaluru
+  </text>
+
+  
+  <text x="48" y="92" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700">
+    $ whoami
+  </text>
+
+  <text x="48" y="148" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.5">
+    Bhavya Arora
+  </text>
+
+  <rect x="48" y="166" width="240" height="4" rx="2" fill="url(#accentLine)" />
+
+  <text x="48" y="206" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="21" font-weight="500">
+    Full-Stack Web · Cross-Platform Mobile · AI/OCR · Embedded IoT
+  </text>
+
+  <text x="48" y="238" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17">
+    Shipping normalized databases, regulatory LLM pipelines, and hardware telemetry.
+  </text>
+
+  
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600">
+    <rect x="48" y="262" width="136" height="30" rx="6" fill="#161b22" stroke="#30363d" />
+    <text x="116" y="282" text-anchor="middle" fill="#58a6ff">FastAPI / C++</text>
+
+    <rect x="196" y="262" width="144" height="30" rx="6" fill="#161b22" stroke="#30363d" />
+    <text x="268" y="282" text-anchor="middle" fill="#3fb950">React / Flutter</text>
+
+    <rect x="352" y="262" width="146" height="30" rx="6" fill="#161b22" stroke="#30363d" />
+    <text x="425" y="282" text-anchor="middle" fill="#d2a8ff">PostgreSQL / AI</text>
+
+    <rect x="510" y="262" width="136" height="30" rx="6" fill="#161b22" stroke="#30363d" />
+    <text x="578" y="282" text-anchor="middle" fill="#ffa657">ESP32 / Linux</text>
+  </g>
+
+  
+  <rect x="748" y="66" width="408" height="226" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5" />
+  <text x="772" y="98" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700">
+    ACTIVE SYSTEMS // SHIPPED
+  </text>
+  <line x1="772" y1="112" x2="1132" y2="112" stroke="#21262d" stroke-width="1.5" />
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15">
+    <circle cx="780" cy="140" r="4.5" fill="#3fb950" />
+    <text x="796" y="145" fill="#f0f6fc" font-weight="700">SafeScan / PackCheck AI</text>
+    <text x="1132" y="145" text-anchor="end" fill="#58a6ff" font-size="13">Web + APK</text>
+
+    <circle cx="780" cy="178" r="4.5" fill="#58a6ff" />
+    <text x="796" y="183" fill="#f0f6fc" font-weight="700">Campus Lost &amp; Found</text>
+    <text x="1132" y="183" text-anchor="end" fill="#8b949e" font-size="13">3NF SQL</text>
+
+    <circle cx="780" cy="216" r="4.5" fill="#ffa657" />
+    <text x="796" y="221" fill="#f0f6fc" font-weight="700">Water Flow Cutoff IoT</text>
+    <text x="1132" y="221" text-anchor="end" fill="#8b949e" font-size="13">ESP32</text>
+
+    <circle cx="780" cy="254" r="4.5" fill="#d2a8ff" />
+    <text x="796" y="259" fill="#f0f6fc" font-weight="700">Collaborative Whiteboard</text>
+    <text x="1132" y="259" text-anchor="end" fill="#8b949e" font-size="13">Canvas</text>
+  </g>
+</svg>
