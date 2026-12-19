@@ -82,6 +82,5 @@
 ### GitHub Overview
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bhavyaa-006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Bhavya Arora's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavyaa-006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img src="./assets/readme/github-metrics.svg" alt="Bhavya Arora's GitHub metrics" />
 </div>
