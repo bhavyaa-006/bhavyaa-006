@@ -1,0 +1,30 @@
+name: Metrics
+on:
+  schedule: [{cron: "0 0 * * *"}]
+  workflow_dispatch:
+  push: {branches: ["main"]}
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          # Personal access token stored as a repository secret named METRICS_TOKEN
+          token: ${{ secrets.METRICS_TOKEN }}
+          # Auto-generated token used to commit the rendered image
+          committer_token: ${{ github.token }}
+          user: bhavyaa-006
+          template: classic
+          base: header, activity, community, repositories, metadata
+          filename: assets/readme/github-metrics.svg
+          config_timezone: Asia/Kolkata
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_details: bytes-size, percentage
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_limit: 8
